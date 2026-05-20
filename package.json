@@ -1,0 +1,26 @@
+{
+  "name": "flowblock-chrome",
+  "version": "0.1.0",
+  "description": "Gentle browser health reminders with AI-aware break opportunities.",
+  "private": true,
+  "scripts": {
+    "build": "webpack",
+    "build:prod": "NODE_ENV=production webpack",
+    "watch": "webpack --watch"
+  },
+  "keywords": [
+    "chrome-extension",
+    "break-reminder",
+    "wellness",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "copy-webpack-plugin": "^14.0.0",
+    "eslint": "^10.4.0",
+    "prettier": "^3.8.3",
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2"
+  }
+}

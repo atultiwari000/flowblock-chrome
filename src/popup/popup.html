@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FlowBlock</title>
+    <link rel="stylesheet" href="/src/popup/popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div>
+          <p class="eyebrow">FlowBlock</p>
+          <h1>AI-aware breaks</h1>
+        </div>
+        <label class="switch" title="Enable FlowBlock">
+          <input id="enabled" type="checkbox" />
+          <span></span>
+        </label>
+      </header>
+
+      <section class="stats" aria-label="Today's stats">
+        <div>
+          <strong id="activeTime">0m</strong>
+          <span>Browser</span>
+        </div>
+        <div>
+          <strong id="breaksTaken">0</strong>
+          <span>Taken</span>
+        </div>
+        <div>
+          <strong id="breaksSkipped">0</strong>
+          <span>Skipped</span>
+        </div>
+      </section>
+
+      <section class="clocks" aria-label="Next reminders">
+        <div><span>Eyes</span><strong id="nextEyes">--</strong></div>
+        <div><span>Breathe</span><strong id="nextBreathe">--</strong></div>
+        <div><span>Move</span><strong id="nextMovement">--</strong></div>
+        <div><span>Water</span><strong id="nextWater">--</strong></div>
+      </section>
+
+      <section class="panel">
+        <div class="row">
+          <div>
+            <label for="siteEnabled">This site</label>
+            <p id="siteHost">No active AI site</p>
+          </div>
+          <label class="switch small" title="Enable FlowBlock for this site">
+            <input id="siteEnabled" type="checkbox" />
+            <span></span>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>Breaks</legend>
+          <label><input type="checkbox" name="breakType" value="eyes" /> Eyes</label>
+          <label><input type="checkbox" name="breakType" value="breathe" /> Breathe</label>
+          <label><input type="checkbox" name="breakType" value="movement" /> Move</label>
+        </fieldset>
+
+        <label for="minimumTaskDuration">Sensitivity</label>
+        <select id="minimumTaskDuration">
+          <option value="30">30 seconds</option>
+          <option value="60">1 minute</option>
+          <option value="120">2 minutes</option>
+        </select>
+      </section>
+
+      <footer>
+        <button id="openOptions" type="button">Options</button>
+        <span id="status" role="status"></span>
+      </footer>
+    </main>
+
+    <script src="/dist/popup.js"></script>
+  </body>
+</html>
